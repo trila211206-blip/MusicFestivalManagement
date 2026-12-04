@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MusicFestivalManagement.BusinessLogic/MusicFestivalManagement.BusinessLogic.csproj" />
+  <Project Path="MusicFestivalManagement.Data/MusicFestivalManagement.Data.csproj" />
+  <Project Path="MusicFestivalManagement.WindowsForms/MusicFestivalManagement.WindowsForms.csproj" />
+</Solution>
